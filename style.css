@@ -1,0 +1,63 @@
+body{
+font-family: 'Segoe UI', Tahoma;
+margin: 0;
+background: #f4f6f9;
+color: #333;
+}
+
+.contenedor{
+display: flex;
+gap: 20px;
+padding: 20px;
+height: 100vh;
+}
+
+.columna{
+flex: 1;
+background: white;
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+input{
+width: 100%;
+padding: 8px;
+border-radius: 8px;
+border: 1px solid #ddd;
+}
+
+button{
+padding: 10px;
+border-radius: 10px;
+border: none;
+cursor: pointer;
+background: #007bff;
+color: white;
+}
+
+button:hover{
+background: #0056b3;
+}
+
+.kpi{
+flex: 1;
+background: #f8f9fa;
+padding: 15px;
+border-radius: 10px;
+}
+
+.alerta{
+padding: 10px;
+margin-bottom: 10px;
+border-radius: 8px;
+}
+
+.alerta-buena{background:#d4edda;}
+.alerta-media{background:#fff3cd;}
+.alerta-mala{background:#f8d7da;}
+
+tr.pagado{
+text-decoration: line-through;
+opacity: 0.6;
+}
